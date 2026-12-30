@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+project.json
+project.tmp
+cache/
+output/
+*.wav
+*.zip
+*.srt
+timeline.json
+.vscode/
+.idea/
